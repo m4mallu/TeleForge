@@ -1,0 +1,54 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+secrets/
+
+# Local bot projects, exports and runtime data
+projects/
+exports/
+private/
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.session
+*.session-journal
+
+# Python environments, caches and test output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Windows build output and logs
+build/
+dist/
+release/
+build-logs/
+*.spec
+*.log
+*.exe
+*.msi
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
